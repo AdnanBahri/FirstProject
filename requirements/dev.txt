@@ -1,0 +1,27 @@
+# Development dependencies
+-r base.txt
+
+# Testing
+pytest>=6.2.0
+pytest-cov>=2.12.0
+pytest-mock>=3.6.0
+
+# Code quality
+black>=21.0.0
+isort>=5.9.0
+flake8>=3.9.0
+mypy>=0.910
+pre-commit>=2.15.0
+
+# Documentation
+sphinx>=4.0.0
+sphinx-rtd-theme>=0.5.0
+
+# Debugging and profiling
+ipdb>=0.13.0
+memory-profiler>=0.58.0
+line-profiler>=3.3.0
+
+# Experiment tracking (optional)
+mlflow>=1.20.0
+wandb>=0.12.0

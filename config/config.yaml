@@ -1,0 +1,58 @@
+project:
+  name: "yahya"
+  version: "0.1.0"
+  description: "ML project template"
+  author: "Adnan"
+
+data:
+  raw_path: "data/raw"
+  processed_path: "data/processed"
+  external_path: "data/external"
+  train_file: "train.csv"
+  test_file: "test.csv"
+  target_column: "target"
+  
+preprocessing:
+  missing_value_strategy: "mean"  # mean, median, mode, drop
+  scaling_method: "standard"      # standard, minmax, robust, none
+  encoding_method: "onehot"       # onehot, label, target
+  feature_selection: true
+  feature_selection_method: "mutual_info"  # mutual_info, chi2, rfe
+  n_features: 10
+
+model:
+  type: "random_forest"           # random_forest, xgboost, lightgbm, svm, neural_network
+  random_state: 42
+  cross_validation_folds: 5
+  test_size: 0.2
+  validation_size: 0.1
+
+training:
+  hyperparameter_tuning: true
+  tuning_method: "random_search"  # random_search, grid_search, bayesian
+  n_trials: 100
+  early_stopping: true
+  early_stopping_rounds: 10
+  
+evaluation:
+  metrics:
+    - "accuracy"
+    - "precision" 
+    - "recall"
+    - "f1_score"
+    - "roc_auc"
+  save_predictions: true
+  save_model: true
+  
+logging:
+  level: "INFO"                   # DEBUG, INFO, WARNING, ERROR
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  save_to_file: true
+  log_file: "logs/project.log"
+
+paths:
+  models: "models"
+  reports: "reports"
+  figures: "reports/figures"
+  metrics: "reports/metrics"
+  logs: "logs"

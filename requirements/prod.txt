@@ -1,0 +1,19 @@
+# Production dependencies
+-r base.txt
+
+# API and web frameworks
+fastapi>=0.68.0
+uvicorn>=0.15.0
+pydantic>=1.8.0
+
+# Database connections
+sqlalchemy>=1.4.0
+psycopg2-binary>=2.9.0
+
+# Cloud and deployment
+boto3>=1.18.0
+azure-storage-blob>=12.8.0
+google-cloud-storage>=1.42.0
+
+# Monitoring
+prometheus-client>=0.11.0
